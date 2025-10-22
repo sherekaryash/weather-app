@@ -1,0 +1,21 @@
+QWidget {
+    background-color: #f7faff;
+    color: #333;
+}
+
+QLineEdit {
+    border: 2px solid #90caf9;
+    border-radius: 8px;
+    padding: 8px;
+    background-color: #fff;
+}
+
+QPushButton {
+    background-color: #42a5f5;
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+}
+QPushButton:hover {
+    background-color: #1e88e5;
+}
